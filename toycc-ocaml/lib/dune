@@ -1,0 +1,7 @@
+(library
+ (name toycc)
+ (public_name toycc)
+ (modules ast lexer parser semantic ir optimize codegen_rv32)
+ (menhir (modules parser))
+ (ocamllex lexer)
+)
